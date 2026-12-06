@@ -19,7 +19,7 @@ mobs:register_mob("zombies4test:walkingzombie", {
 	group_attack = true,
 	pathfinding = true,
 	reach = 3,
-	damage = 3,
+	damage = 2.5, -- 3
 	hp_min = 20,
 	hp_max = 20,
 	armor = 100,

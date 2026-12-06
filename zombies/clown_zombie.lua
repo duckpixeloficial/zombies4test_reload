@@ -17,7 +17,7 @@ mobs:register_mob("zombies4test:clown_zombie", {
 	group_attack = true,
 	pathfinding = true,
 	reach = 3,
-	damage = 2,
+	damage = 3,
 	hp_min = 25,
 	hp_max = 25,
 	armor = 100,

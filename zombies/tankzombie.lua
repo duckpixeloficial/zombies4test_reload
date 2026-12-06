@@ -27,7 +27,7 @@ mobs:register_mob("zombies4test:tankzombie", {
 	attack_type = "dogfight",
 	pathfinding = 1,
 	reach = 3,
-	damage = 12,
+	damage = 6.5, -- 12
 	hp_min = 500,
 	hp_max = 500,
 	armor = 60,

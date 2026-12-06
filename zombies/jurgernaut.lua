@@ -93,7 +93,7 @@ mobs:register_mob("zombies4test:policezombie", {
 	group_attack = true,
 	pathfinding = true,
 	reach = 3,
-	damage = 2,
+	damage = 3,
 	hp_min = 20,
 	hp_max = 20,
 	armor = 100,

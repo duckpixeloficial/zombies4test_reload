@@ -18,7 +18,7 @@ mobs:register_mob("zombies4test:bride", {
 	group_attack = true,
 	pathfinding = true,
 	reach = 3,
-	damage = 4,
+	damage = 3.5, -- 4
 	attack_chance = 95,
 	hp_min = 50,
 	hp_max = 50,

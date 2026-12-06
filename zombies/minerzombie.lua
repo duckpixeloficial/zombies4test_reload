@@ -20,7 +20,7 @@ mobs:register_mob("zombies4test:minerzombie", {
 	pathfinding = true,
 	attack_npcs = false,
 	reach = 3,
-	damage = 3,
+	damage = 2.5, -- 3
 	hp_min = 20,
 	hp_max = 20,
 	armor = 100,

@@ -16,7 +16,7 @@ mobs:register_mob("zombies4test:jumperzombie", {
 	attack_type = "dogfight",
 	pathfinding = 1,
 	reach = 3,
-	damage = 4,
+	damage = 5.5,
 	hp_min = 350,
 	hp_max = 350,
 	armor = 80,

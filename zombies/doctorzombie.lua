@@ -19,7 +19,7 @@ mobs:register_mob("zombies4test:doctorzombie", {
 	group_attack = true,
 	pathfinding = true,
 	reach = 3,
-	damage = 3,
+	damage = 2.5, -- 3
 	hp_min = 10,
 	hp_max = 10,
 	armor = 100,

@@ -18,7 +18,7 @@ mobs:register_mob("zombies4test:crawlerzombie", {
 	group_attack = true,
 	pathfinding = true,
 	reach = 2,
-	damage = 3,
+	damage = 1, -- 3
 	hp_min = 10,
 	hp_max = 10,
 	armor = 100,

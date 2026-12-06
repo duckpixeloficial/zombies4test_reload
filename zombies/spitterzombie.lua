@@ -28,7 +28,7 @@ mobs:register_mob("zombies4test:spitterzombie", {
 	shoot_offset = 1,
 	pathfinding = true,
 	reach = 3,
-	damage = 6,
+	damage = 3.5,
 	hp_min = 100,
 	hp_max = 100,
 	armor = 100,

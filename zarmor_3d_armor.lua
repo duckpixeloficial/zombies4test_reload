@@ -6,6 +6,12 @@ core.register_alias("zombies4test:chestplate_Juggernaut","zombies4test:chestplat
 core.register_alias("zombies4test:leggings_Juggernaut","zombies4test:leggings_juggernaut")
 core.register_alias("zombies4test:boots_Juggernaut","zombies4test:boots_juggernaut")
 
+--- ARMORS : 
+if core.global_exists("armor") then
+	  armor.config.level_multiplier = 0.29
+      armor.config.heal_multiplier = 0.99
+end
+
 local function add_hud_goggles(player)
  local p_name = player:get_player_name()
  

@@ -19,7 +19,7 @@ mobs:register_mob("zombies4test:boomer", {
 	explosion_timer = 3,
 	pathfinding = true,
 	reach = 3,
-	damage = 18,
+	damage = 4.5, -- 18 padrao
 	hp_min = 10,
 	hp_max = 10,
 	armor = 100,
